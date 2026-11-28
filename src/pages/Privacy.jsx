@@ -14,7 +14,7 @@ export default function Privacy() {
       <div className="container narrow prose">
         <h1>Privacy</h1>
         {/* When the Meta Pixel ID goes in, change this to the date it goes live. */}
-        <p className="meta">Last updated 2 November 2026</p>
+        <p className="meta">Last updated 27 November 2026</p>
         <p>
           This notice covers the {company.name} website at globalalfabet.com. Each Alfa product has its own notice:{" "}
           <a href="https://app.maps.globalalfabet.com/privacy">Alfa Maps</a>, covering maps.globalalfabet.com and the
