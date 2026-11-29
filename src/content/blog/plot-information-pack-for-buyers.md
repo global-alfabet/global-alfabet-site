@@ -136,7 +136,7 @@ Before you send a plot information pack, check that it has:
 
 ## How Alfa Maps makes plot packs
 
-[Alfa Maps](https://maps.globalalfabet.com/) turns a developer's layout plan and plot list into an [interactive 3D site plan](/blog/interactive-3d-site-plan-for-property-developers) that buyers explore on their phone. On each plot, a buyer can tap **Download plot pack (PDF)**. The pack is made on the spot from the estate as it is at that moment, so the price and status are the latest the developer has set.
+[Alfa Maps](https://maps.globalalfabet.com/) turns a developer's layout plan and plot list into an [interactive 3D site plan](/blog/interactive-3d-site-plan-for-property-developers) that buyers explore on their phone. On each plot, a buyer can tap **Download plot pack (PDF)**. The pack is made on the spot from the estate as the buyer sees it, so it carries the prices and statuses the developer has published.
 
 Each pack is three A4 pages:
 
@@ -146,7 +146,7 @@ Each pack is three A4 pages:
 
 Every pack carries the developer's logo (or name) and colour, the date it was made and a note that prices may change. If your market says stand, lot or erf, the pack uses your word throughout.
 
-What the pack doesn't include is just as important. Alfa Maps doesn't hold your title documents, the state of your services or your estate rules. Send those alongside the plot pack, or ask your lawyer which ones buyers may see.
+What the pack leaves out is just as important. A plot pack doesn't include your title documents, the state of your services or your estate rules. Send those alongside the plot pack, or ask your lawyer which ones buyers may see.
 
 ## See a plot pack for yourself
 
@@ -166,4 +166,4 @@ Three or four A4 pages for one plot is enough. Put the site plan and the price f
 Usually not. Say which papers exist and how a buyer's lawyer can see them.
 
 **How do I keep plot packs up to date?**
-Date every pack, keep the numbers the same as your price list, and include a link to the latest version. Alfa Maps makes each pack when the buyer downloads it, so it shows the price and status at that moment.
+Date every pack, keep the numbers the same as your price list, and include a link to the latest version. Alfa Maps makes each pack on the spot from the estate as the buyer sees it, so it carries the prices and statuses the developer has published.
