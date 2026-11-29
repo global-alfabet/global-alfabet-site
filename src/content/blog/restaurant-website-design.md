@@ -14,9 +14,9 @@ The examples below come from Tarrowen, a concept in our Studio library: a websit
 
 ## 1. The menu, as real text on the page
 
-The menu is the reason most people open a restaurant website. It is also where many sites let people down, with a scanned PDF or a photo of a printed menu.
+For many people, the menu is the reason to open a restaurant website. It is also where many sites let people down, with a scanned PDF or a photo of a printed menu.
 
-- **Write the menu as text on the page.** A PDF has to be downloaded, then zoomed and scrolled sideways on a phone. A photo of a menu can't be resized cleanly at all. The W3C's accessibility guidance says [real text styled with CSS is better than images of text](https://www.w3.org/WAI/tutorials/images/textual/): it can be resized without losing clarity, and readers can change its colours.
+- **Write the menu as text on the page.** A PDF often opens as a download or in a separate viewer, then has to be zoomed and scrolled sideways on a phone. A photo of a menu blurs when it's enlarged. The W3C's accessibility guidance says [real text styled with CSS is better than images of text](https://www.w3.org/WAI/tutorials/images/textual/): it can be resized without losing clarity, and readers can change its colours.
 - **Show prices.** A menu without prices leaves people guessing whether they can afford the evening. If prices change often, keep the page right rather than leaving them off.
 - **Group it the way you serve it.** Starters, mains, sides and desserts; or small plates and large plates. Short section names make the menu easy to scan.
 - **Keep a PDF only as an extra,** for people who want to print it or share it.
@@ -48,7 +48,7 @@ See it on [Tarrowen](/studio/library/tarrowen): the Book a table screen asks for
 - **Say when the kitchen closes,** if it closes before the doors do.
 - **Plan for holidays.** Add a line when your hours change, and take it down after. Google lets you set [special hours for holidays and events](https://support.google.com/business/answer/6303076?hl=en) on your Business Profile without changing your regular hours.
 
-See it on [Tarrowen](/studio/library/tarrowen): the Tonight screen opens with "Open today: Dinner 17:30 to 22:00", then the tables left tonight (labelled as sample times).
+See it on [Tarrowen](/studio/library/tarrowen): the Tonight screen shows "Open today: Dinner 17:30 to 22:00" under its heading, then the tables left tonight (labelled as sample times).
 
 ## 4. Where you are, and directions in one tap
 
@@ -70,13 +70,13 @@ Our [5 checks for a small business website](/blog/small-business-website-checkli
 
 People with a food allergy, or who don't eat meat, check the menu before they come. Make it easy for them.
 
-- **Mark dishes clearly,** with short labels or symbols such as V for vegetarian and GF for gluten-free, and a key that explains them on the same page.
+- **Mark dishes clearly,** with short labels or symbols such as V for vegetarian and GF for gluten-free (or "can be made gluten-free", if that is what you mean), and a key that explains them on the same page.
 - **Add a line about allergies:** for example, "Tell us about any allergy when you book or order, and we'll talk you through the menu."
 - **Keep it current.** When a recipe changes, change the marks the same day. A wrong label is worse than none.
 
 Rules on allergen information differ from place to place. Check what your local food safety authority asks restaurants to provide, and follow that on your menu and your website.
 
-See it on [Tarrowen](/studio/library/tarrowen): dishes carry vegetarian and gluten-free marks, the desktop menu has a dietary key, and the booking form has a box for allergies.
+See it on [Tarrowen](/studio/library/tarrowen): dishes carry V (vegetarian) and GF (can be made gluten-free) marks, the menu has a key that explains them, and the booking form has a box for allergies.
 
 ## 7. Photos of your real food and your real room
 
@@ -121,7 +121,7 @@ Open your website on your phone, on mobile data, and check:
 6. Dishes are marked for common diets, with a key and a line about allergies.
 7. The photos show your real food and your real room, as they are today.
 8. Text is easy to read, buttons are easy to tap, and the page says whether the entrance is step-free.
-9. PageSpeed Insights shows the main page loading in 2.5 seconds or less, or you know what to fix first.
+9. PageSpeed Insights shows a Largest Contentful Paint of 2.5 seconds or less, or you know what to fix first.
 10. Hours, address, menu and booking link match your Google Business Profile.
 
 ## Want help with your restaurant website?
