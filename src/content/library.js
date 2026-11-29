@@ -124,7 +124,7 @@ export const library = [
       "Screens say what's in stock and when to collect it; stock, times and the yard ticket are labelled as examples, and there are no prices.",
     ],
     mobile: [
-      appScreen("kernaby", "stock", "Kernaby's Stock screen: a soil-brown header with the logo and a search field, five woodcut category tiles (seed, feed, fencing, tools, water), and a list of layer feed, barbed wire and a water tank marked In stock or Order in. Example stock."),
+      appScreen("kernaby", "stock", "Kernaby's Stock screen: a soil-brown header with the logo and a search field, five woodcut category tiles (seed, feed, fencing, tools, water), and a list of layer feed, barbed wire, a water tank and vegetable seed packets, marked In stock or Order in. Example stock."),
       appScreen("kernaby", "item", "Kernaby's item screen for Layer feed, 50 kg: a large woodcut print of a hen on kraft, a quantity stepper set to 10 sacks, the line \"Pellets for laying hens. Feed as the label says.\" and a Reserve for collection button."),
       appScreen("kernaby", "reserve", "Kernaby's Your reservation screen: 10 sacks of layer feed and 2 rolls of barbed wire, three collection times with Tomorrow 07:00 to 12:00 picked in maize, \"Pay at the yard when you collect.\" and a Reserve button. Example times."),
       appScreen("kernaby", "ticket", "Kernaby's yard ticket on soil brown: a kraft ticket reading Ticket 0427, Ready to collect, Bay 3, a drawn square pattern (not a real code) and the items, with \"Show this at the yard gate.\""),
@@ -201,7 +201,8 @@ export const library = [
   // trolley cropped out), 544856345 (Volunteer page, hands only), 488728476 (cork board behind the leaflet).
   // 678307715 and 265749079 not used; 532673979 dropped by marketing. Not a
   // real charity or cause: no amounts, figures, impact claims or registration wording. Every stock photo is captioned
-  // as stock. Kettlow coral (#F2787A, pink-salmon) is kept for shapes only and is not Alfa Homes' coral. No AI.
+  // as stock; the three home page cards with recognisable people (1575040101, 471326793, 980775284) also say "People
+  // shown are models." (Adobe Stock's sensitive-use terms; reviewer, 29 Nov 2026). Kettlow coral (#F2787A, pink-salmon) is kept for shapes only and is not Alfa Homes' coral. No AI.
   {
     slug: "kettlow",
     share: "/library/kettlow/share.jpg",
@@ -228,7 +229,7 @@ export const library = [
         "desktop-sections",
         1600,
         2220,
-        "The rest of Kettlow's home page: How a visit works in three steps on warm paper, three stock photo cards for tea and a chat, help with a phone and a lift to the shops, a coral wash band asking \"Have an hour a week?\", and an ink footer.",
+        "The rest of Kettlow's home page: How a visit works in three steps on warm paper, three stock photo cards for tea and a chat, help with a phone and a lift to the shops, each tagged \"Stock photo. People shown are models.\", a coral wash band asking \"Have an hour a week?\", and an ink footer.",
       ),
       pic(
         "kettlow",
@@ -268,8 +269,8 @@ export const library = [
         "mockup-leaflet",
         1600,
         1200,
-        "A Kettlow leaflet pinned to a stock photo of a cork board: the logo, a photo of tea, the hero line, three numbered steps and hello@kettlow.example.",
-        "Example leaflet. Stock photo of a cork board, with our leaflet added.",
+        "A Kettlow leaflet pinned to a stock photo of a cork board: the logo, a stock photo of tea, tagged as stock, the hero line, three numbered steps and hello@kettlow.example.",
+        "Example leaflet. Stock photos of a cork board and of tea, with our leaflet added.",
       ),
     ],
     tools: [...DRAWN, "Adobe Stock photos"],
