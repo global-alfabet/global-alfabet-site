@@ -1121,6 +1121,17 @@ a.way:hover {
   border-radius: var(--radius-card);
   margin: 40px 0 8px;
 }
+.article-figure {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.article-credit {
+  margin: 0 0 8px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
 .prose {
   font-size: 19px;
   line-height: 1.6;

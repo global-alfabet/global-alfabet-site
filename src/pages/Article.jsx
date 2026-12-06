@@ -26,9 +26,10 @@ export default function Article() {
         </p>
       </div>
       {post.cover && (
-        <div className="container">
+        <figure className="container article-figure">
           <img className="article-cover" src={post.cover} alt={post.coverAlt || ""} />
-        </div>
+          {post.coverCredit && <figcaption className="article-credit">{post.coverCredit}</figcaption>}
+        </figure>
       )}
       <div className="container narrow prose" dangerouslySetInnerHTML={{ __html: post.html }} />
     </article>
