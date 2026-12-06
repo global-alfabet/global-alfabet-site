@@ -32,7 +32,7 @@ Keep each point to a line or two.
 7. **Who you want to stand apart from.** Name two or three competitors, so your logo doesn't look like theirs.
 8. **The practical details.** Your budget range, the date you need it by, and who has the final say. One decision-maker, or two at most, keeps the work moving.
 
-See it on [Brumaro](/studio/library/brumaro): a coffee roaster's logo has to work on coffee bags, cups and a shop sign, and as a small app icon. Each of the five directions is shown on those things, and every one still reads as a 32 px app icon.
+See it on [Brumaro](/studio/library/brumaro): a coffee roaster's logo has to work on coffee bags, cups and a shop sign, and as a small app icon. Each direction is shown on one or two of those things, and every one still reads as a 32 px app icon.
 
 ## 3. What to leave out
 
