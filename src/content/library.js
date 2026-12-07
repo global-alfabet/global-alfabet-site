@@ -20,7 +20,9 @@
 //   compare    optional: two pictures of the same view, compared with a slider:
 //              { before: { src, alt, label }, after: { src, alt, label }, width, height, caption }
 //   tools      what it was made with
-//   made       "YYYY-MM"
+//   made       "YYYY-MM": the month we made it, shown on the page
+//   updated    optional "YYYY-MM-DD": the day the item's page last changed on the live site (the day its pull request
+//              merged). The sitemap's lastmod. Without it, the first day of `made`. Change it when you change the item.
 //   ai         true if any picture was made with AI-assisted tools
 //   label      optional: replaces "Concept work for a fictional brand." when that isn't the right words
 //   share      optional: a 1200x630 JPG for link previews (WhatsApp, LinkedIn…); without it the site's own picture
@@ -64,8 +66,12 @@ export const countOf = (kind, n) => (n === 1 ? `One ${kind.one}` : `${n} ${kind.
 export const industries = [
   { id: "events", label: "Events" },
   { id: "agriculture", label: "Agriculture" },
+  { id: "automotive", label: "Automotive" },
+  { id: "architecture", label: "Architecture" },
   { id: "beauty", label: "Beauty" },
+  { id: "construction", label: "Construction" },
   { id: "education", label: "Education" },
+  { id: "energy", label: "Energy" },
   { id: "engineering", label: "Engineering" },
   { id: "fashion", label: "Fashion" },
   { id: "finance", label: "Finance" },
@@ -75,6 +81,7 @@ export const industries = [
   { id: "hospitality", label: "Hotels and travel" },
   { id: "legal", label: "Legal" },
   { id: "nonprofit", label: "Charities and nonprofits" },
+  { id: "logistics", label: "Logistics" },
   { id: "property", label: "Property" },
   { id: "retail", label: "Retail" },
 ];
@@ -278,6 +285,717 @@ export const library = [
     updated: "2026-11-28",
     ai: false,
   },
+  // Brands 21 and 22 (designed 27 Nov 2026). Kept together at the top of the list, like Ostrak and Arbekk (PR #44)
+  // and Skarvo and Penrayo (PR #47).
+  // Ivrosa Flowers: drawn in HTML, CSS and SVG with SIL OFL fonts (Gloock, Albert Sans); logo, wrap print, care card,
+  // tag and flat lay drawn in code; free Adobe Stock photos licensed under the Standard licence (Adobe backup LOG,
+  // 24 Nov 2026): 531281427 (home page hero and share picture, cropped to the bouquet below the florist's face),
+  // 108963532 (bouquet cards and screens, workroom photos), 644240402 (bouquet cards, events photo, phone mockup
+  // background, blurred), 1192572328 (wrap mockup, cropped clear of the card reader, with our wrap print added).
+  // 1894114060 not used; 164676436 dropped by marketing. Every stock photo is captioned as stock. No AI.
+  {
+    slug: "ivrosa",
+    share: "/library/ivrosa/share.jpg",
+    brand: "Ivrosa Flowers",
+    business: "Florist",
+    industry: "retail",
+    kind: "website",
+    summary: "A photo-led website and ordering screens for a florist, with its logo, a bouquet wrap and a care card.",
+    choices: [
+      "White first and photo-led, with Gloock headings, one leaf green for buttons and peony pink only in the petal, the wrap and small markers.",
+      "The logo is ivrosa in lowercase Gloock, with the dot of the i a single peony petal on a thin green stem.",
+      "Every bouquet names its flowers and comes with a care card; prices, dates and orders are labelled as examples.",
+    ],
+    mobile: [
+      phone("ivrosa", "week", "Ivrosa's This week's flowers screen: a stock photo card for The market bunch, $38 (example price), with chips for ranunculus, eucalyptus and waxflower, the next card cut off at the edge as the row scrolls, and a petal-pink subscription card."),
+      phone("ivrosa", "bouquet", "Ivrosa's bouquet screen for The market bunch, $38: a stock photo of ranunculus, four flower names with peony ticks, Small, Medium and Large chips with Medium picked, a card message field and a green Add to basket button."),
+      phone("ivrosa", "delivery", 'Ivrosa\'s delivery screen, "When should it arrive?": Thu 4, Fri 5 and Sat 6 Feb with Friday picked, collect or delivery, delivery address and recipient\'s phone fields, and Continue to payment. Example dates.'),
+      phone("ivrosa", "care", 'Ivrosa\'s care card screen, "Keep them going": four steps with thin green line icons (trim, vase, water, place) and a green card for The market bunch, delivered Fri 5 Feb. Example order.'),
+    ],
+    desktop: [
+      page("ivrosa", 'Ivrosa\'s home page: "Flowers, named and wrapped by hand." in large Gloock type on white beside a tall stock photo of a pink bouquet, with a frosted card naming its flowers and saying it is a stock photo.'),
+      pic(
+        "ivrosa",
+        "desktop-sections",
+        1600,
+        2976,
+        "The rest of Ivrosa's home page: three bouquet cards with example prices, a petal-pink subscription band, a flowers for small events section with a stock photo, the wrap mockup, and a leaf-green footer.",
+      ),
+      pic(
+        "ivrosa",
+        "desktop-care",
+        1600,
+        1830,
+        "Ivrosa's flower care page: How to keep your flowers going, four green cards with line drawings (trim, vase, water, place), one line on each flower this month beside a stock photo, and two short questions.",
+      ),
+    ],
+    images: [
+      pic(
+        "ivrosa",
+        "logo-board",
+        1600,
+        1200,
+        "The Ivrosa logo board: ivrosa in black Gloock with a peony petal over the i and flowers below, the petal and stem in a pink circle, the logo in white on leaf green, palette and type.",
+        "The logo, its alternates, palette and type.",
+      ),
+      pic(
+        "ivrosa",
+        "wrap",
+        1600,
+        1200,
+        "Flat artwork for the Ivrosa bouquet wrap: white paper with a repeat of small peony petals and green stems, pink tissue, a round seal, a green ribbon and tag, and an A6 care card front and back.",
+        "The bouquet wrap, flat artwork.",
+      ),
+      pic(
+        "ivrosa",
+        "mockup-wrap",
+        1600,
+        1200,
+        "A stock photo of hands wrapping a small bouquet in pink paper, with the Ivrosa petal print added to the paper.",
+        "The wrap in use. Stock photo with our print added.",
+      ),
+      pic(
+        "ivrosa",
+        "mockup-phone",
+        1600,
+        1200,
+        "A phone showing Ivrosa's bouquet screen in front of a blurred stock photo of wrapped flowers in buckets, with a frosted card reading \"Every flower, named.\"",
+        "The bouquet screen at the shop. Stock photo, blurred, with our screen added.",
+      ),
+      pic(
+        "ivrosa",
+        "mockup-flatlay",
+        1600,
+        1200,
+        "An illustration of the Ivrosa care card front and back and the green swing tag on a ribbon, with two eucalyptus sprigs and a few loose peony petals on white.",
+        "Care card and tag. An illustration, drawn in code.",
+      ),
+    ],
+    tools: [...DRAWN, "Adobe Stock photos"],
+    made: "2026-11",
+    updated: "2026-11-27",
+    ai: false,
+  },
+  // Holtrig Auto Repairs: drawn in HTML, CSS and SVG with SIL OFL fonts (Zilla Slab, Rubik); logo, sign, brake
+  // diagram, workshop front, job card and key tag drawn in code; free Adobe Stock photos licensed under the Standard
+  // licence (Adobe backup LOG, 24 Nov 2026): 479178273 (home page hero and share picture, a small mark on the engine
+  // cover blurred), 401102578 (prices photo and the Found something screen), 223406218 (How it works photo, cropped
+  // above the lift's labels and stripes, an exhibition sign blurred, colour toned down), 168473828 (phone mockup
+  // background, blurred so no maker marks can be read). 517164845 not used; 435242134 dropped by marketing. Every
+  // stock photo is captioned as stock. Kept clear of JetWash (a real client): no navy, emerald, pale blue or washing. No AI.
+  {
+    slug: "holtrig",
+    share: "/library/holtrig/share.jpg",
+    brand: "Holtrig Auto Repairs",
+    business: "Auto repair workshop",
+    industry: "automotive",
+    kind: "website",
+    summary: "A website and booking screens for a car repair workshop, with its logo, a written quote, a brake diagram and the workshop sign.",
+    choices: [
+      "Grey steel blue on white and concrete, with gunmetal for the header, footer and sign; Zilla Slab headings and squarer 8 px corners.",
+      "The logo is HOLTRIG in slab capitals on a steel bar like a workshop lintel, with the crossbar of the H drawn as a hex-bolt head.",
+      "Each screen says what the job is, what was found and what it costs, in that order; prices, times and findings are labelled as examples.",
+    ],
+    mobile: [
+      phone("holtrig", "book", 'Holtrig\'s booking screen, "What does your car need?": chips for service, brakes, tyres, battery, warning light and something else with Brakes picked, a registration field reading PLATE 001, three example times and a Book a repair button.'),
+      phone("holtrig", "quote", "Holtrig's Your quote screen for PLATE 001: front brake pads fitted $120, brake fluid change 45, labour included, total $165, \"Nothing is done until you approve it.\", and Approve and Ask a question buttons. Example prices."),
+      phone("holtrig", "found", 'Holtrig\'s "We found something else" screen: a stock photo of tyres, a note that the rear tyres are close to the wear marks, $140 for two, and Add to this job and Not now buttons. Example finding and prices.'),
+      phone("holtrig", "ready", "Holtrig's status screen: a steel blue timeline from booked in at 08:00 to ready to collect at 14:30, a gunmetal card reading Ready to collect at Bay 2, and a Message the workshop button. Example times."),
+    ],
+    desktop: [
+      page("holtrig", 'Holtrig\'s home page: a gunmetal header and a wide stock photo of gloved hands working in an engine bay, with a frosted card reading "Car repairs, explained before we start." and Book a repair and How it works buttons.'),
+      pic(
+        "holtrig",
+        "desktop-sections",
+        1600,
+        2664,
+        "The rest of Holtrig's home page: eight cards with thin steel blue icons for what the workshop fixes, four numbered steps on concrete beside a stock photo of a car on a lift, an example price table beside a stock photo of tyres, and a gunmetal footer with example hours.",
+      ),
+      pic(
+        "holtrig",
+        "desktop-brakes",
+        1600,
+        1548,
+        "Holtrig's Brakes page: three signs to watch for, a drawn diagram of a disc, pad and calliper with a plain line on each, three numbered steps and an example price table.",
+      ),
+    ],
+    images: [
+      pic(
+        "holtrig",
+        "logo-board",
+        1600,
+        1200,
+        "The Holtrig logo board: HOLTRIG in gunmetal slab capitals on a steel blue bar with AUTO REPAIRS below, the H with its hex-bolt crossbar on a steel blue square, the logo in white on gunmetal, palette and type.",
+        "The logo, its alternates, palette and type.",
+      ),
+      pic(
+        "holtrig",
+        "sign",
+        1600,
+        1200,
+        "Flat artwork for the Holtrig sign set: a long gunmetal fascia with the white logo, steel blue bay number plates 1 to 4, an opening-hours plate with example hours, and an A-board reading Book a repair.",
+        "Fascia, bay numbers, hours plate and A-board, flat artwork.",
+      ),
+      pic(
+        "holtrig",
+        "mockup-front",
+        1600,
+        1200,
+        "An illustration of a two-bay workshop front with the Holtrig fascia over two roller doors, bay numbers 1 and 2, and the A-board on the pavement.",
+        "The workshop front. An illustration, drawn in code.",
+      ),
+      pic(
+        "holtrig",
+        "mockup-phone",
+        1600,
+        1200,
+        "A phone showing Holtrig's Your quote screen on a workbench in front of a blurred stock photo of a tool wall, with a frosted card reading \"Approve each job from your phone.\"",
+        "The quote on a phone. Stock photo, blurred, with our screen added.",
+      ),
+      pic(
+        "holtrig",
+        "mockup-jobcard",
+        1600,
+        1200,
+        "An illustration of a printed Holtrig job card for PLATE 001 with the quote lines and a total of $165, beside a steel blue key tag for Bay 2 on a concrete surface.",
+        "Example job card and key tag. An illustration, drawn in code.",
+      ),
+    ],
+    tools: [...DRAWN, "Adobe Stock photos"],
+    made: "2026-11",
+    updated: "2026-11-27",
+    ai: false,
+  },
+  // Brands 19 and 20 (designed 26 Nov 2026). Kept together at the top of the list, like Ostrak and Arbekk (PR #44).
+  // Skarvo: drawn in HTML, CSS and SVG with SIL OFL fonts (Exo 2, Instrument Sans); logo, van and map drawn in code;
+  // free Adobe Stock photos licensed under the Standard licence (Adobe backup LOG, 23 Nov 2026): 980807027 (home page
+  // hero, captioned as stock), 1095431492 (business band, captioned; and blurred behind the phone mockup), 450469085
+  // (label mockup, cropped above the numbers on the glass). 301642815 and 425912788 not used; 374737303 dropped by marketing. No AI.
+  {
+    slug: "skarvo",
+    share: "/library/skarvo/share.jpg",
+    brand: "Skarvo",
+    business: "Courier",
+    industry: "logistics",
+    kind: "app",
+    summary: "A booking and tracking app and website for a same-day courier, with its logo, a drawn map, the van livery and a shipping label.",
+    choices: [
+      "White and fog first, with night navy for text and one signal orange for the parcel, slashes, route and buttons, never for text on white.",
+      "The logo is SKARVO in heavy italic capitals, with the last O a tilted orange parcel and one white tape line across it.",
+      "Times, sizes and prices in plain numbers, every one labelled as an example, with no promises about speed or cover.",
+    ],
+    mobile: [
+      phone("skarvo", "send", 'Skarvo\'s Send a parcel screen: collect from and deliver to fields, Small, Medium and Large size chips with Medium picked, Today $9.50 and Tomorrow $6.00 (example prices) and an orange Book collection button.'),
+      phone("skarvo", "track", "Skarvo's Track screen for SK 4821 7730: a drawn map of unnamed streets with an orange route and a navy van, arriving between 14:00 and 15:00, a timeline at Out for delivery and Sam, the driver."),
+      phone("skarvo", "delivered", 'Skarvo\'s Delivered screen: a navy tick, "Delivered at 14:36.", left with reception, signed by Ana, and a drawn delivery photo of a parcel at a door, marked as an example.'),
+      phone("skarvo", "business", "Skarvo's Business account screen for an example shop: 18 sent this week and 2 out now (example figures), a regular pickup switch for Mon, Wed and Fri at 15:00, and four recent parcels with status chips."),
+    ],
+    desktop: [
+      page("skarvo", 'Skarvo\'s home page: "Parcels across town, picked up when you\'re ready." in large white italic type on night navy under three orange slashes, beside a stock photo of a courier wheeling a parcel from a white van.'),
+      pic(
+        "skarvo",
+        "desktop-sections",
+        1600,
+        1792,
+        "The rest of Skarvo's home page: three steps with big orange italic numbers, sizes and example prices for today and tomorrow, a navy business band with a stock photo, and the footer.",
+      ),
+      pic(
+        "skarvo",
+        "desktop-business",
+        1600,
+        1883,
+        "Skarvo's For business page: four feature cards (regular pickups, upload a list, returns labels, monthly invoice), the business account on a laptop, and a per-parcel price table marked as examples.",
+      ),
+    ],
+    images: [
+      pic(
+        "skarvo",
+        "logo-board",
+        1600,
+        1200,
+        "The Skarvo logo board: SKARVO in navy italic capitals with an orange parcel O, the parcel on a navy square, the logo on navy, the wide version with three slashes, palette and type.",
+        "The logo, its alternates, the wide version, palette and type.",
+      ),
+      pic(
+        "skarvo",
+        "van",
+        1600,
+        1200,
+        "Flat livery artwork for a generic white van from the side, back and front: a navy lower band with the white logo, three orange slashes behind the cab door, and the parcel on both rear doors.",
+        "Van livery, side, back and front. Flat artwork on a drawn, generic van.",
+      ),
+      pic(
+        "skarvo",
+        "mockup-van",
+        1600,
+        1200,
+        "An illustration of the Skarvo van in its livery parked at a plain grey kerb.",
+        "The van at the kerb. An illustration, drawn in code.",
+      ),
+      pic(
+        "skarvo",
+        "mockup-phone",
+        1600,
+        1200,
+        "A blurred stock photo of a courier at an open van, with a phone showing Skarvo's Track screen and a frosted card reading \"Follow the van on the map.\" added.",
+        "Tracking on a phone. Stock photo with our screen added.",
+      ),
+      pic(
+        "skarvo",
+        "mockup-label",
+        1600,
+        1200,
+        "A stock photo of a parcel passed between two pairs of hands, with orange Skarvo tape and a white example shipping label with a drawn barcode added.",
+        "Label and tape. Stock photo with our label added; the barcode scans to nothing.",
+      ),
+    ],
+    tools: [...DRAWN, "Adobe Stock photos"],
+    made: "2026-11",
+    updated: "2026-11-26",
+    ai: false,
+  },
+  // Penrayo Solar: drawn in HTML, CSS and SVG with SIL OFL fonts (Sora, Red Hat Text); logo, roof drawings, report and
+  // laptop drawn in code; free Adobe Stock photos licensed under the Standard licence (Adobe backup LOG, 23 Nov 2026):
+  // 562625176 (home page hero and share picture, both captioned as stock), 483730131 (photo band, no safety wording near it),
+  // 171324126 (phone mockup background, blurred). 496152691 not used; 1747659131 and 614656764 dropped by marketing.
+  // Palette changed from the brief: a lighter cell blue instead of a deep panel blue, so it stays apart from Skarvo's
+  // night navy, and sun yellow only as the sun disk and a few small markers (marketing confirmed, 26 Nov). No AI.
+  {
+    slug: "penrayo",
+    share: "/library/penrayo/share.jpg",
+    brand: "Penrayo Solar",
+    business: "Solar installer",
+    industry: "energy",
+    kind: "app",
+    summary: "A website and customer app for a solar installer, with its logo, drawn roof plans, a daily energy chart and a survey report.",
+    choices: [
+      "White and sky first, with one clear cell blue for headings, buttons and charts; sun yellow appears only as the sun disk and a few small markers.",
+      "The logo is a sun disk rising behind a tilted panel with two white cell lines, beside penrayo in a lowercase geometric sans.",
+      "Units are explained in plain words, every figure is labelled as an example, and there are no savings, payback or environmental claims.",
+    ],
+    mobile: [
+      phone("penrayo", "today", 'Penrayo\'s Today screen: a thin sun arc at 14:00 over "12.4 kWh made so far today", 2.1 kW right now, 326 kWh this month, an hourly chart and a line explaining kWh and kW. Example figures.'),
+      phone("penrayo", "history", 'Penrayo\'s History screen: Week, Month and Year with Month picked, daily bars for March with the most in a day, 3 Mar, 21.8 kWh, marked in blue, and "Cloudy days make less. That\'s normal."'),
+      phone("penrayo", "install", "Penrayo's Your install screen: a timeline with the roof survey, panel layout, install day and switch-on done and the app marked now with a sun dot, a drawn roof plan with 10 panels on the back roof, and a Message your installer button."),
+      phone("penrayo", "survey", 'Penrayo\'s Book a roof survey form: "Tell us about your roof.", chips for roof type, which way it faces and shade, a street field, three example visit dates and a blue button.'),
+    ],
+    desktop: [
+      page("penrayo", 'Penrayo\'s home page: a stock photo of an installer fixing panels on a flat roof, with a frosted card reading "Solar panels, planned around your roof." in blue and a yellow sun disk in the top corner.'),
+      pic(
+        "penrayo",
+        "desktop-sections",
+        1600,
+        2247,
+        "The rest of Penrayo's home page: four steps on sky blue, the app on a phone beside three short lines, a stock photo band of two installers lifting a panel with a frosted card, and the footer.",
+      ),
+      pic(
+        "penrayo",
+        "desktop-install",
+        1600,
+        1812,
+        "Penrayo's How an install works page: four cards with drawn diagrams (the survey, the panel layout from above, install day, switch-on with the app) and three plain questions and answers.",
+      ),
+    ],
+    images: [
+      pic(
+        "penrayo",
+        "logo-board",
+        1600,
+        1200,
+        "The Penrayo Solar logo board: a yellow sun behind a tilted blue panel beside penrayo in blue, the mark on a sky square, the logo in white on blue, app icon sizes, palette and type.",
+        "The logo, its alternates, the app icon, palette and type.",
+      ),
+      pic(
+        "penrayo",
+        "mockup-phone",
+        1600,
+        1200,
+        "A phone showing Penrayo's Today screen in front of a blurred stock photo of solar cells against a blue sky.",
+        "The app over panels. Stock photo, blurred, with our screen added.",
+      ),
+      pic(
+        "penrayo",
+        "mockup-report",
+        1600,
+        1200,
+        "An illustration of an A4 Penrayo roof survey report on a table, with the mark, a drawn roof plan with ten panels and a short list of roof type, direction, shade and panels, beside a pen.",
+        "The survey report, marked as an example. An illustration, drawn in code.",
+      ),
+      pic(
+        "penrayo",
+        "mockup-laptop",
+        1600,
+        1200,
+        "An illustration of a laptop on a kitchen table in morning light, showing Penrayo's home page.",
+        "The website on a laptop. An illustration, drawn in code.",
+      ),
+    ],
+    tools: [...DRAWN, "Adobe Stock photos"],
+    made: "2026-11",
+    updated: "2026-11-26",
+    ai: false,
+  },
+  // Brands 17 and 18 (designed 25 Nov 2026). Kept together at the top of the list so they rebase cleanly.
+  // Ostrak Build: drawn in HTML, CSS and SVG with SIL OFL fonts (Anybody, Public Sans); the extension is a three.js
+  // model; free Adobe Stock photos licensed under the Standard licence (Adobe backup LOG, 23 Nov 2026): 446725602
+  // (phone mockup, Extensions card), 268328877 (folder mockup), 404836328 (Renovations card), 359371422 (New builds
+  // card). The photos only show the kind of work and carry no safety wording. 277383537 not used. No AI.
+  {
+    slug: "ostrak",
+    share: "/library/ostrak/share.jpg",
+    brand: "Ostrak Build",
+    business: "Building contractor",
+    industry: "construction",
+    kind: "app",
+    summary: "A client app and website for a building contractor, with its logo, 3D build stages, a site board and a quote folder.",
+    choices: [
+      "Concrete and white first, with charcoal for text and one deep plant amber for bars, blocks and buttons, never for text on white.",
+      "The logo is OSTRAK in wide, heavy capitals over an amber lintel bar, with BUILD set small inside the bar.",
+      "Every build is shown in stages and weeks, in plain building words, with example timelines and no promises about dates or prices.",
+    ],
+    mobile: [
+      phone("ostrak", "build", 'Ostrak\'s Your build screen: a rear extension, 14 weeks (example), a stage bar at Roof, week 6 of 14, "Roof trusses arrive Tuesday." and a 3D illustration at week 6.'),
+      phone("ostrak", "plan", "Ostrak's Plan screen for the week of Mon 18 Jan: five day rows from wall plates to no work at the weekend, a side-gate note and the site lead, Tomas."),
+      phone("ostrak", "choices", 'Ostrak\'s Choices screen: "Two choices due Fri 22 Jan", window frames in charcoal or white, one large or two small roof lights (+$420), and an agreed $85 socket. Example prices.'),
+      phone("ostrak", "request", 'Ostrak\'s Request a site visit form: "Tell us about your project.", five project chips, rough size, start date, street and drawings, and an amber button.'),
+    ],
+    desktop: [
+      page("ostrak", 'Ostrak\'s home page: "Extensions and renovations, built week by week." in wide heavy type on concrete, beside a 3D illustration of a finished rear extension.'),
+      pic(
+        "ostrak",
+        "desktop-sections",
+        1600,
+        1964,
+        "The rest of Ostrak's home page: three cards with stock photos (extensions, renovations, new builds), four steps with big amber numbers, a charcoal band and the footer.",
+      ),
+      pic(
+        "ostrak",
+        "desktop-extensions",
+        1600,
+        2058,
+        "Ostrak's Rear extensions page: three 3D illustrations (walls up, roof on, finished), what a typical build includes, and an amber 14-week example timeline.",
+      ),
+    ],
+    images: [
+      pic(
+        "ostrak",
+        "logo-board",
+        1600,
+        1200,
+        "The Ostrak Build logo board: OSTRAK over an amber lintel bar with BUILD, the charcoal lintel mark with a wide O, the logo on charcoal, palette and type.",
+        "The logo, its two alternates, the app icon, palette and type.",
+      ),
+      pic(
+        "ostrak",
+        "render-stages",
+        1600,
+        1200,
+        "Three 3D illustrations of the same rear extension from one camera: block walls up, the flat roof on, and finished with sliding doors and a table inside.",
+        "Walls up, roof on, finished. 3D illustration of a fictional project.",
+      ),
+      pic(
+        "ostrak",
+        "render-corner",
+        1600,
+        1200,
+        "A high corner 3D illustration of the finished single-storey rear extension, with its roof light and sliding doors, on a plain two-storey house.",
+        "The finished extension from above. 3D illustration of a fictional project.",
+      ),
+      pic(
+        "ostrak",
+        "mockup-board",
+        1600,
+        1200,
+        'An illustration of a charcoal Ostrak site board on a timber fence: the lintel mark, the logo, "Rear extension in progress." and hello@ostrak.example.',
+        "The site board. An illustration, drawn in code.",
+      ),
+      pic(
+        "ostrak",
+        "mockup-phone",
+        1600,
+        1200,
+        "A stock photo of a hard hat, plans and a tape measure on a desk, with a phone showing Ostrak's Your build screen added.",
+        "The build on a phone. Stock photo with our screen added.",
+      ),
+      pic(
+        "ostrak",
+        "mockup-folder",
+        1600,
+        1200,
+        "A stock photo of hard hats, gloves and a tape measure on a concrete floor, with a charcoal Ostrak quote folder and a printed example weekly plan added.",
+        "Quote folder and weekly plan. Stock photo with our folder added.",
+      ),
+    ],
+    tools: [...DRAWN, "three.js", "Adobe Stock photos"],
+    made: "2026-11",
+    ai: false,
+  },
+  // Arbekk Studio ("Studio", never "Architects": a protected title in many countries): drawn in HTML, CSS and SVG with
+  // SIL OFL fonts (Schibsted Grotesk, JetBrains Mono); the white models are three.js; free Adobe Stock photos licensed
+  // under the Standard licence (Adobe backup LOG, 23 Nov 2026): 637609417 (mood image on the home page, captioned as
+  // stock) and 182347520 (phone mockup, turned black and white). Stock is never shown on a project. No AI.
+  {
+    slug: "arbekk",
+    share: "/library/arbekk/share.jpg",
+    brand: "Arbekk Studio",
+    business: "Architecture studio",
+    industry: "architecture",
+    kind: "website",
+    summary: "A website and project app for an architecture studio, with its logo, white 3D models, a drawing sheet and stationery.",
+    choices: [
+      "Black, white and grey, with square corners and square buttons; the only colour is a small red square, never a button or a band.",
+      "The logo is arbekk in a tight lowercase grotesque, with a small red square above the last k, like a marker on a site plan.",
+      "Projects are white card-style 3D models, numbered and named by type, with facts in small monospace labels and no claims about awards or energy.",
+    ],
+    mobile: [
+      phone("arbekk", "projects", "Arbekk's Projects screen: filter chips with ALL marked by a red square, and five fictional projects with white model thumbnails, from 014 Courtyard house to 006 Village hall extension."),
+      phone("arbekk", "project", "Arbekk's 014 Courtyard house screen: a white 3D model, a facts table (house, 186 m², sloping garden plot, five rooms around a courtyard, planning drawings) and a Turn the model button."),
+      phone("arbekk", "viewer", "Arbekk's model viewer: the courtyard house cut at ground level, with a red dot at the entrance, and CUT AT and SUN controls set to GROUND and 17:00."),
+      phone("arbekk", "start", 'Arbekk\'s Start a project form: "Tell us what you\'re planning.", five monospace chips, three fields with underlines and a square black Send button.'),
+    ],
+    desktop: [
+      page("arbekk", 'Arbekk\'s home page: "Houses and small buildings, drawn from the site up." in very large black type, with a white 3D model of the courtyard house casting long shadows.'),
+      pic(
+        "arbekk",
+        "desktop-sections",
+        1600,
+        2360,
+        "The rest of Arbekk's home page: three square white model stills, four process steps under hairlines, a black and white stock mood image and a paper footer.",
+      ),
+      pic(
+        "arbekk",
+        "desktop-courtyard",
+        1600,
+        3112,
+        "Arbekk's 014 Courtyard house page: a wide model still, the facts table, an aerial view, a section, a drawn ground floor plan and the model viewer panel.",
+      ),
+    ],
+    images: [
+      pic(
+        "arbekk",
+        "logo-board",
+        1600,
+        1200,
+        "The Arbekk Studio logo board: arbekk in black with a small red square, the black tile with a white a, the logo on black, the mono ARBEKK STUDIO lockup, palette and type.",
+        "The logo, its alternates, the mono lockup, palette and type.",
+      ),
+      pic(
+        "arbekk",
+        "render-hero",
+        1600,
+        1200,
+        "A 3D illustration of the white massing model of 014 Courtyard house, stepping down a slope, with long low-sun shadows and white lollipop trees.",
+        "014 Courtyard house in low sun. 3D illustration of a fictional project.",
+      ),
+      pic(
+        "arbekk",
+        "render-section",
+        1600,
+        1200,
+        "A 3D illustration of the courtyard house model cut through the courtyard, with the cut walls and roofs in solid black.",
+        "Section through the courtyard. 3D illustration of a fictional project.",
+      ),
+      pic(
+        "arbekk",
+        "render-sun",
+        1600,
+        1200,
+        "Three 3D illustrations of the courtyard house model from one camera, with the sun at 09:00, 12:00 and 17:00.",
+        "Sun study. 3D illustration of a fictional project; sun positions are illustrative.",
+      ),
+      pic(
+        "arbekk",
+        "mockup-sheet",
+        1600,
+        1200,
+        "An illustration of an A2 drawing sheet pinned to a pale wall: the ground floor plan, a section, and a title block reading ARBEKK, 014 COURTYARD HOUSE, FICTIONAL PROJECT.",
+        "The drawing sheet. An illustration, drawn in code.",
+      ),
+      pic(
+        "arbekk",
+        "mockup-phone",
+        1600,
+        1200,
+        "A black and white stock photo of hands at a desk with a white card model and drawings, with a phone showing Arbekk's model viewer added.",
+        "The model viewer on a phone. Stock photo with our screen added.",
+      ),
+      pic(
+        "arbekk",
+        "mockup-stationery",
+        1600,
+        1200,
+        "An illustration of Arbekk's stationery: a letterhead with the mono lockup, a business card front and back, and a compliments slip.",
+        "Letterhead, business card and compliments slip. An illustration, drawn in code.",
+      ),
+    ],
+    tools: [...DRAWN, "three.js", "Adobe Stock photos"],
+    made: "2026-11",
+    ai: false,
+  },
+  // Designed 24 Nov 2026 in HTML, CSS and SVG, with SIL OFL fonts (Bricolage Grotesque, Figtree), and free Adobe Stock
+  // photos licensed under the Standard licence: 434630477, 863445216, 231737628, 454201040 (its phone screen showed
+  // a real place name: blurred on the home page, covered by our screen in the mockup). The Old harbour walk picture
+  // is drawn. The photos only show the kind of trip; no real places are named. No AI.
+  {
+    slug: "tavendi",
+    share: "/library/tavendi/share.jpg",
+    brand: "Tavendi Tours",
+    business: "Tour operator",
+    industry: "hospitality",
+    kind: "website",
+    summary: "A website and booking app for a small tour operator, with its logo, a luggage tag and a trip confirmation card.",
+    choices: [
+      "Big sunset photos lead, on warm sand, with deep dusk teal for headings and the footer, and one sunset apricot for buttons and the sun.",
+      "The logo is tavendi in a bold lowercase grotesque, with the dot of the i replaced by a half-sun sitting on a thin horizon line.",
+      "Every tour says what you'll do, how long it takes and what to bring. Dates are requests, confirmed by email, with no promises about wildlife.",
+    ],
+    mobile: [
+      phone("tavendi", "tours", 'Tavendi\'s Tours screen: "Stay out for the sunset." over a photo of an empty road at sunset, and three tours from $30 to $420. Example prices.'),
+      phone("tavendi", "tour", "Tavendi's Sunset plains drive screen: 4 hours, up to 8 people, a timed plan from 15:30 to 19:30, what to bring, from $65 a person. Example prices."),
+      phone("tavendi", "request", "Tavendi's Request a date screen: a January calendar with three example dates and Sat 23 Jan chosen, 2 adults, and a Send request button."),
+      phone("tavendi", "trips", "Tavendi's Your trips screen: one trip waiting for confirmation, one confirmed for 09:00 at Ombrey Quay, and the fictional office's hours."),
+    ],
+    desktop: [
+      page("tavendi", 'Tavendi\'s home page: "Stay out for the sunset." in huge sand letters over a photo of a long road at sunset, with a frosted card and two buttons.'),
+      pic(
+        "tavendi",
+        "desktop-sections",
+        1600,
+        2654,
+        "The rest of Tavendi's home page: three tour cards with photos and example prices, How it works in three steps, a photo band and a dusk teal footer.",
+      ),
+      pic(
+        "tavendi",
+        "desktop-coast",
+        1600,
+        1933,
+        "Tavendi's Coast and hills page: a sunset photo header, from $420 a person, three day cards, what's included and a drawn route map with invented names. Example prices.",
+      ),
+    ],
+    images: [
+      pic(
+        "tavendi",
+        "logo-board",
+        1600,
+        1200,
+        "The Tavendi logo board: tavendi in dusk teal with a sunset half-sun for the dot of the i, the app icon, the logo in sand over a photo, palette and type.",
+        "The logo, its two alternates, the app icon, palette and type.",
+      ),
+      pic(
+        "tavendi",
+        "mockup-phone",
+        1600,
+        1200,
+        "A stock photo of a walker holding a phone above a hillside, with Tavendi's Sunset plains drive screen placed on the phone.",
+        "The tour on a phone. Stock photo with our screen added.",
+      ),
+      pic(
+        "tavendi",
+        "mockup-laptop",
+        1600,
+        1200,
+        "An illustration of a laptop showing Tavendi's home page on a sand table, with a drawn map and a cup of coffee.",
+        "The home page on a laptop. An illustration, drawn in code.",
+      ),
+      pic(
+        "tavendi",
+        "mockup-tag",
+        1600,
+        1200,
+        "An illustration of a dusk teal Tavendi luggage tag with the half-sun icon, beside a printed trip confirmation for the Old harbour walk.",
+        "Luggage tag and trip confirmation. An illustration, drawn in code.",
+      ),
+    ],
+    tools: [...DRAWN, "Adobe Stock photos"],
+    made: "2026-11",
+    ai: false,
+  },
+  // Designed 24 Nov 2026 in HTML, CSS and SVG, with an SIL OFL font (Plus Jakarta Sans), and free Adobe Stock photos
+  // licensed under the Standard licence: 444488016, 89255843, 456006072, 420286868, 480974676 (cropped clear of its
+  // price sign). The photos only show the kind of food. The bag artwork, table scene and sticker are drawn; the
+  // door mockup is Stock 420286868 with its plain paper bag recoloured basil and our logo added. No AI.
+  {
+    slug: "lettavo",
+    share: "/library/lettavo/share.jpg",
+    brand: "Lettavo",
+    business: "Grocery delivery",
+    industry: "food-drink",
+    kind: "app",
+    summary: "A shopping app and website for a grocery delivery service, with its logo, paper bags and a bag seal sticker.",
+    choices: [
+      "White first, with basil green for the header, logo and bags, and tomato red for price tags and big shapes; red buttons use a deeper tomato so white text stays readable.",
+      "The logo is lettavo in a bold lowercase sans, with the final o drawn as a tomato with a small leaf crown.",
+      "Big food photos, and every item shows its weight and price. Delivery slots are picked by the customer and labelled as examples, with no speed promises.",
+    ],
+    mobile: [
+      phone("lettavo", "shop", "Lettavo's Shop screen: a search field, a Fruit and veg bag at $18, five aisles and Your usual list with tomatoes, lettuce and a baguette. Example prices."),
+      phone("lettavo", "item", "Lettavo's Tomatoes, 500 g screen: a photo of tomatoes in a paper bag, a $2.40 price tag, a quantity of 2 and an Add 2 to basket, $4.80 button. Example prices."),
+      phone("lettavo", "slot", 'Lettavo\'s "When should we come?" screen: a street field, Thursday chosen and four delivery slots, one full and 17:00 to 19:00 picked. Example slots.'),
+      phone("lettavo", "placed", 'Lettavo\'s confirmation: "All set for Thursday.", 14 items for $46.20 with delivery, and a timeline from Order placed to Delivered. Example order.'),
+    ],
+    desktop: [
+      page("lettavo", 'Lettavo\'s home page: "Groceries, delivered when it suits you." on a white frosted card over a top-view photo of vegetables in paper bags.'),
+      pic(
+        "lettavo",
+        "desktop-sections",
+        1600,
+        2454,
+        "The rest of Lettavo's home page: six aisle tiles, How it works in three steps on lettuce green, a paper bag at a front door, and a basil footer.",
+      ),
+      pic(
+        "lettavo",
+        "desktop-aisle",
+        1600,
+        1800,
+        "Lettavo's Fruit and veg page: filter chips, twelve items with photos, weights and prices, and a blush basket panel with a Checkout button. Example prices.",
+      ),
+    ],
+    images: [
+      pic(
+        "lettavo",
+        "logo-board",
+        1600,
+        1200,
+        "The Lettavo logo board: lettavo in basil with a tomato for the final o, the tomato app icon, the logo in white on basil, palette and type.",
+        "The logo, its two alternates, the app icon, palette and type.",
+      ),
+      pic(
+        "lettavo",
+        "bags",
+        1600,
+        1200,
+        "Lettavo's packaging laid flat: a basil grocery bag with the white logo and a tomato circle on one corner, a kraft produce bag with a label, and a round seal sticker.",
+        "Grocery bag, produce bag and seal sticker. Flat artwork.",
+      ),
+      pic(
+        "lettavo",
+        "mockup-door",
+        1600,
+        1200,
+        "A stock photo of a full paper grocery bag at a green front door, coloured basil with the white Lettavo logo added.",
+        "A bag at the door. Stock photo with our logo added.",
+      ),
+      pic(
+        "lettavo",
+        "mockup-phone",
+        1600,
+        1200,
+        "A phone showing Lettavo's Shop screen, in front of a blurred photo of vegetables in paper bags.",
+        "The Shop screen on a phone. Illustration over a stock photo.",
+      ),
+      pic(
+        "lettavo",
+        "mockup-table",
+        1600,
+        1200,
+        "An illustration from above of a Lettavo grocery bag, two produce bags and the seal sticker on a white table, with photos of tomatoes, an apple and cucumbers.",
+        "Bags and produce, from above. An illustration with stock photos.",
+      ),
+    ],
+    tools: [...DRAWN, "Adobe Stock photos"],
+    made: "2026-11",
+    ai: false,
+  },
   // Designed 23 Nov 2026 in HTML, CSS and SVG, with SIL OFL fonts (Libre Caslon Display, Libre Caslon Text, Karla);
   // stationery, folder and door drawn as flat shapes; no photos, stock or AI.
   {
@@ -360,6 +1078,7 @@ export const library = [
     ],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-23",
     ai: false,
   },
   // Designed 23 Nov 2026 in HTML, CSS and SVG, with SIL OFL fonts (Hanken Grotesk, DM Mono); the bottles are drawn
@@ -460,6 +1179,7 @@ export const library = [
     ],
     tools: [...DRAWN, "three.js"],
     made: "2026-11",
+    updated: "2026-11-23",
     ai: false,
   },
   // Designed 22 Nov 2026 in HTML, CSS and SVG, with SIL OFL fonts (Big Shoulders Display, Barlow, Barlow Semi
@@ -529,6 +1249,7 @@ export const library = [
     ],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-23",
     ai: false,
   },
   // Designed 22 Nov 2026 in HTML, CSS and SVG, with SIL OFL fonts (Source Serif 4, Source Sans 3); ledger card,
@@ -598,6 +1319,7 @@ export const library = [
     ],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-23",
     ai: false,
   },
   // Designed 21 Nov 2026 in HTML, CSS and SVG, with SIL OFL fonts (Syne, Archivo); garments drawn as flat shapes; no
@@ -694,6 +1416,7 @@ export const library = [
     ],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-23",
     ai: false,
   },
   // Designed 21 Nov 2026 in HTML, CSS and SVG, with SIL OFL fonts (Marcellus, Pinyon Script, Mulish); no photos, stock
@@ -782,6 +1505,7 @@ export const library = [
     ],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-23",
     ai: false,
   },
   // Designed 20 Nov 2026 in HTML, CSS and SVG, with SIL OFL fonts (Bagel Fat One, Outfit); no photos, stock or AI.
@@ -877,6 +1601,7 @@ export const library = [
     ],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-23",
     ai: false,
   },
   // Designed 20 Nov 2026 in HTML, CSS, SVG and three.js, with SIL OFL fonts (Cormorant Garamond, Jost); no photos,
@@ -981,6 +1706,7 @@ export const library = [
     ],
     tools: ["HTML and CSS", "SVG", "three.js"],
     made: "2026-11",
+    updated: "2026-11-23",
     ai: false,
   },
   // Designed 18 Nov 2026 in HTML, CSS and SVG, with SIL OFL fonts (Newsreader, Work Sans); no photos, stock or AI.
@@ -1068,6 +1794,7 @@ export const library = [
     ],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-18",
     ai: false,
   },
   // Designed 18 Nov 2026 in HTML, CSS and SVG, with SIL OFL fonts (Quicksand, Atkinson Hyperlegible); no photos,
@@ -1156,6 +1883,7 @@ export const library = [
     ],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-18",
     ai: false,
   },
   // Designed 17 Nov 2026 in HTML, CSS, SVG and three.js, with SIL OFL fonts; no photos, stock or AI.
@@ -1251,6 +1979,7 @@ export const library = [
     ],
     tools: ["HTML and CSS", "SVG", "three.js"],
     made: "2026-11",
+    updated: "2026-11-17",
     ai: false,
   },
   // Designed 17 Nov 2026 in HTML, CSS and SVG, with SIL OFL fonts; no photos, stock or AI.
@@ -1338,6 +2067,7 @@ export const library = [
     ],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-17",
     ai: false,
   },
   {
@@ -1369,6 +2099,7 @@ export const library = [
     images: [],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-16",
     ai: false,
   },
   {
@@ -1400,6 +2131,7 @@ export const library = [
     images: [],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-16",
     ai: false,
   },
   {
@@ -1479,6 +2211,7 @@ export const library = [
     ],
     tools: ["SVG", "potrace"],
     made: "2026-11",
+    updated: "2026-11-16",
     ai: false,
   },
   {
@@ -1579,6 +2312,7 @@ export const library = [
     },
     tools: ["three.js"],
     made: "2026-11",
+    updated: "2026-11-16",
     ai: false,
     label: "Concept visual for a fictional home.",
   },
@@ -1611,6 +2345,7 @@ export const library = [
     images: [],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-16",
     ai: false,
   },
   {
@@ -1647,6 +2382,7 @@ export const library = [
     images: [],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-16",
     ai: false,
   },
   {
@@ -1678,6 +2414,7 @@ export const library = [
     images: [],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-16",
     ai: false,
   },
   {
@@ -1704,6 +2441,7 @@ export const library = [
     images: [],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-16",
     ai: false,
   },
   {
@@ -1735,6 +2473,7 @@ export const library = [
     images: [],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-16",
     ai: false,
   },
   {
@@ -1761,6 +2500,7 @@ export const library = [
     images: [],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-16",
     ai: false,
   },
   {
@@ -1792,6 +2532,7 @@ export const library = [
     images: [],
     tools: DRAWN,
     made: "2026-11",
+    updated: "2026-11-16",
     ai: false,
   },
 ];
