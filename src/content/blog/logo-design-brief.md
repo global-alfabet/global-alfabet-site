@@ -4,8 +4,8 @@ subtitle: A logo design brief that fits on one page, the files and checks a good
 author: Julius Choga
 date: 2027-01-22
 category: Guides
-cover: /library/brumaro/share.jpg
-coverAlt: Five logo directions for Brumaro, a fictional coffee roaster, with their five app icons. Concept work for a fictional brand
+cover: /images/blog/logo-design-brief/logo-design-brief-cover.jpg
+coverAlt: Five logo directions for Brumaro, a fictional coffee roaster, with their five app icons, under the label Concept work for a fictional brand
 summary: A one-page logo design brief: your business, audience, where the logo goes, the feel, must-haves, who decides. Then the files you get and how to give feedback.
 ---
 A good logo starts with a good brief. The brief tells the designer what your business is, who it's for, where the logo will live and how it should feel. It also says what to avoid, what it must include, when you need it and who decides. A good designer then sends back a few directions, the chosen logo in every version you need, the files in the right formats, and a simple sheet that says how to use it.
@@ -70,7 +70,7 @@ Give the date you need the final files, and the date of anything they're needed 
 
 ### Before you send it: check the name
 
-A logo is only useful if you can keep using it. Before you spend time on a design, search for businesses with the same or a similar name in your trade. WIPO's [Global Brand Database](https://www.wipo.int/en/web/global-brand-database/index) lets you search international trademarks and trademarks from participating national and regional offices. WIPO itself advises searching the registers of national or regional offices too, and suggests talking to a trademark attorney. Do that before you register a name or a logo.
+A logo is only useful if you can keep using it. Before you spend time on a design, search for businesses with the same or a similar name in your trade. WIPO's [Global Brand Database](https://www.wipo.int/en/web/global-brand-database/index) lets you search international trademarks and trademarks from participating national and regional offices. WIPO suggests also searching national and regional registers, and says you may consult a trademark attorney. Do that before you register a name or a logo.
 
 ## What a good designer sends back
 
@@ -117,7 +117,7 @@ See it on [Kernaby](/studio/library/kernaby): its logo board shows the main logo
 
 ### The licences, in writing
 
-Ask what you own when the work is done, and get it in writing. Ask about the fonts too. Each font has a licence that says what you may use it for. The [OFL FAQ](https://openfontlicense.org/ofl-faq/) says fonts released under the SIL Open Font Licence can be used for any kind of design work, logos included, and that you remain the owner of the artwork you make with them. A paid font's licence may say something different, so read it or ask your designer to check it.
+Ask what you own when the work is done, and get it in writing. Ask about the fonts too. Each font has a licence that says what you may use it for. The [OFL FAQ](https://openfontlicense.org/ofl-faq/) says fonts released under the SIL Open Font License can be used for any kind of design work, logos included, and that you remain the owner of the artwork you make with them. A paid font's licence may say something different, so read it or ask your designer to check it.
 
 The same goes for any picture or symbol in the logo: it should be drawn for you, not taken from a stock library or another website.
 
@@ -174,4 +174,4 @@ A page or two that shows the logo's colours with their codes, its fonts and thei
 Checked on 11 December 2026.
 
 - World Intellectual Property Organization (WIPO), [Global Brand Database](https://www.wipo.int/en/web/global-brand-database/index): search international and national trademarks; also search national or regional registers and consider a trademark attorney.
-- SIL, [OFL FAQ](https://openfontlicense.org/ofl-faq/) (version 1.1-update8, last updated 9 November 2026): fonts under the SIL Open Font Licence may be used for any design work, logos included, and you remain the owner of the artwork.
+- SIL, [OFL FAQ](https://openfontlicense.org/ofl-faq/) (version 1.1-update8, last updated 9 November 2026): fonts under the SIL Open Font License may be used for any design work, logos included, and you remain the owner of the artwork.
