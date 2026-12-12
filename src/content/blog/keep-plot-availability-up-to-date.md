@@ -1,5 +1,5 @@
 ---
-title: How to keep plot availability up to date across a sales team
+title: How to keep plot availability current across a sales team
 subtitle: Clear statuses, one person who changes them, a reservation register and a weekly check, so every seller and buyer sees the same plot availability map.
 author: Julius Choga
 date: 2027-01-27
@@ -102,18 +102,18 @@ When a buyer says "your agent told me it was for sale", you need to know when it
 [Alfa Maps](https://maps.globalalfabet.com/) turns your layout plan and plot list into an [interactive 3D site plan](/blog/interactive-3d-site-plan-for-property-developers) that buyers explore on their phone. Availability is part of every plot:
 
 - **Three statuses.** Every plot is For sale, Reserved or Sold. Areas that aren't for sale, such as a school or shops, are marked Not for sale with their name, and are left out of the counts and the prices.
-- **Only your team changes them.** Your company's owners and staff edit the estate and press Save changes. Agents and buyers can't edit anything.
+- **Only your team changes them.** Your company's owners and staff, and Global Alfabet, who set up the estate, edit it and press Save changes. Agents and buyers can't edit anything.
 - **One estate behind every link.** Your shared link, each agent's link, a link to a single plot and the estate on your own website all open the same saved estate. Anyone who opens or refreshes a link after you save sees the change.
 - **Buyers see the status at a glance.** A legend shows how many plots are for sale, reserved and sold, and with Colours on (the default) sold plots are red and reserved plots amber on the map. The plot list can be filtered by status, and shows Sold instead of a price. A sold plot has no Ask about this plot button.
 - **A quick list for the person who updates it.** In Admin, the Plots tab lists plots by status, with a status choice on every row. Each plot can also carry a short note shown to buyers.
-- **Every change is recorded.** The estate's Activity shows who did what, including every plot status and price change. Your team sees it; agents don't.
+- **Changes are recorded.** The estate's Activity records who changed what, including plot status and price changes. Your team sees it; agents don't.
 - **Plot packs are dated.** The PDF a buyer downloads shows the plot's status and the date it was made, and says the 3D estate always shows the latest prices and availability.
 
 Two things Alfa Maps doesn't do: it doesn't track when a reservation runs out, and it doesn't see your payments. Keep the reservation register and the weekly check above. And if two people edit at the same time, the last save is the one that counts, so one person doing the updates still matters.
 
 ## See it for yourself
 
-Our [demo estate](https://maps.globalalfabet.com/demo/) is fictional. Open it, switch to Admin, mark a plot as reserved and press Save changes: the legend, the colours and the plot list change at once. In the demo, your changes stay in your own browser.
+Our [demo estate](https://maps.globalalfabet.com/demo/) is fictional. Open it, switch to Admin, mark a plot as reserved and press Save changes: the legend, the colours and the plot list change at once. In the demo, your changes stay in this browser tab and nobody else sees them.
 
 **[Explore the demo](https://maps.globalalfabet.com/demo/)**, or get in touch at hello@globalalfabet.com to book a demo for your sales team.
 
