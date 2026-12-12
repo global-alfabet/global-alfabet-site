@@ -126,7 +126,7 @@ export const library = [
     choices: [
       "Cream and paper with barber black and a clean pole red, used in stripes, buttons and small badges, never as a full red page.",
       "The logo is a round badge: GARVELL in Alfa Slab One around a black ring, Barbers in Pacifico and a short band of pole stripes.",
-      "Screens show what's free now and book a chair in three taps; times, bookings and hours are labelled as examples, and there are no prices.",
+      "Screens show which chairs are free now and book a chair, a barber and a time; times, bookings and hours are labelled as examples, and there are no prices.",
     ],
     mobile: [
       appScreen("garvell", "today", "Garvell's Today screen on cream: the badge, Open today 09:00 to 19:00, a black card reading Chairs free now: 1 with a red Walk in button (sample), and a Book a chair list of five services with their times."),
@@ -135,7 +135,7 @@ export const library = [
       appScreen("garvell", "visits", "Garvell's Your cuts screen: two past visits with Book again buttons, a card asking \"Same again in four weeks?\", a drawn shop front with the address and opening hours, and Get directions and Get in touch buttons. Example visits and hours."),
     ],
     desktop: [
-      page("garvell", 'Garvell\'s home page: a cream hero with a pole-stripe edge, "Sharp cuts. Easy booking." in black and red slab capitals, Book a chair and See services buttons, and the badge sign hanging from a black iron bracket.'),
+      page("garvell", 'Garvell\'s home page: a cream hero with a pole-stripe edge, "Sharp cuts. Easy booking." in black and red slab letters, Book a chair and See services buttons, and the badge sign hanging from a black iron bracket.'),
       pic(
         "garvell",
         "desktop-sections",
@@ -210,7 +210,7 @@ export const library = [
     business: "Tutoring centre",
     industry: "education",
     kind: "website",
-    summary: "A website and parent screens for an after-school tutoring centre for ages 9 to 16, with its logo, a worksheet and folder, and a door sticker.",
+    summary: "A website and parent screens for a tutoring centre for ages 9 to 16, with its logo, worksheet, folder and door sticker.",
     choices: [
       "White with big flat circles and rounded blocks in sunflower, ultramarine and periwinkle, calm ink type, and one small poppy dot.",
       "The logo is ollibo in lowercase Baloo 2, starting with a sunflower circle and ending with an ultramarine one, with a poppy dot on the i.",
@@ -220,7 +220,7 @@ export const library = [
       appScreen("ollibo", "week", "Ollibo's This week screen: a big sunflower circle at the top right, \"Hi, Rumi\", a chip for Leo, age 11, two session cards (Maths on Tuesday with Ada, Reading and writing on Thursday with Ben) and a periwinkle card for the homework room. Example sessions."),
       appScreen("ollibo", "note", "Ollibo's session note, \"Maths with Ada, Tue 12 Jan\": what we practised, what went well and a ten-minute task to try at home, each with a small poppy dot, a butter card for next time and a Reply to Ada button. Example note."),
       appScreen("ollibo", "book", "Ollibo's Meet a tutor first screen: subject chips with Maths picked, age chips with 9 to 11 picked, three example dates with Wed 20 Jan picked, and a Book Wed 20 Jan, 16:00 button in ultramarine."),
-      appScreen("ollibo", "plans", "Ollibo's Plans screen: Once a week, Twice a week and Homework room only on rounded cards with a coloured circle each, a note to ask about prices at the first session, and a drawn map tile for the centre with its hours. Example hours."),
+      appScreen("ollibo", "plans", "Ollibo's Plans screen: Once a week, Twice a week and Homework room only on rounded cards with a coloured circle each, a note to ask us about prices, and a drawn map tile for the centre with its hours. Example hours."),
     ],
     desktop: [
       page("ollibo", 'Ollibo\'s home page: "Homework feels easier with someone beside you." in large ink Baloo 2, Book a first session and See the timetable buttons, and a sunflower circle, an ultramarine block and a periwinkle circle behind a drawn open notebook and pencil.'),
