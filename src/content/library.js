@@ -108,6 +108,176 @@ const page = (slug, alt) => pic(slug, "desktop", 1600, 1000, alt);
 const DRAWN = ["HTML and CSS", "SVG"];
 
 export const library = [
+  // Brands 13 and 15 (designed 12 Dec 2026), the last two of the planned 24. Kept together at the top of the list, like
+  // Kernaby and Kettlow (PR #52).
+  // Garvell Barbers: drawn in HTML, CSS and SVG with SIL OFL fonts (Alfa Slab One, Pacifico, Libre Franklin); logo,
+  // hanging sign, window decal, chairs, shop front, barber pole, appointment card and service list drawn in code. No
+  // photos, stock or AI (the brief's optional stock photos were not needed). No prices and no offers: the brief's
+  // example prices and its loyalty line were left out until Julius decides (safe choice, 12 Dec 2026). Times, hours,
+  // bookings and visits are labelled as examples. No faces: barbers are first names with initials.
+  {
+    slug: "garvell",
+    share: "/library/garvell/share.jpg",
+    brand: "Garvell Barbers",
+    business: "Barber shop",
+    industry: "beauty",
+    kind: "website",
+    summary: "A website and booking screens for a four-chair barber shop, with its badge logo, a hanging sign, a window decal and an appointment card.",
+    choices: [
+      "Cream and paper with barber black and a clean pole red, used in stripes, buttons and small badges, never as a full red page.",
+      "The logo is a round badge: GARVELL in Alfa Slab One around a black ring, Barbers in Pacifico and a short band of pole stripes.",
+      "Screens show what's free now and book a chair in three taps; times, bookings and hours are labelled as examples, and there are no prices.",
+    ],
+    mobile: [
+      appScreen("garvell", "today", "Garvell's Today screen on cream: the badge, Open today 09:00 to 19:00, a black card reading Chairs free now: 1 with a red Walk in button (sample), and a Book a chair list of five services with their times."),
+      appScreen("garvell", "book", "Garvell's booking screen for Skin fade, 40 min: four barber choices shown as initials (Sam, Nico, Jo, Any barber) with Nico picked, a day strip with Tue 12 picked, five times with 13:40 in red, and a Book 13:40 with Nico button. Example times."),
+      appScreen("garvell", "booked", "Garvell's booked screen on barber black: a red tick, \"See you Tuesday, Dan.\", a paper ticket for a skin fade with Nico on Tue 12 Jan at 13:40, Add to calendar and Change or cancel buttons, and a pole-stripe band. Example booking."),
+      appScreen("garvell", "visits", "Garvell's Your cuts screen: two past visits with Book again buttons, a card asking \"Same again in four weeks?\", a drawn shop front with the address and opening hours, and Get directions and Get in touch buttons. Example visits and hours."),
+    ],
+    desktop: [
+      page("garvell", 'Garvell\'s home page: a cream hero with a pole-stripe edge, "Sharp cuts. Easy booking." in black and red slab capitals, Book a chair and See services buttons, and the badge sign hanging from a black iron bracket.'),
+      pic(
+        "garvell",
+        "desktop-sections",
+        1600,
+        2244,
+        "The rest of Garvell's home page: four drawn chairs, three busy and one free to walk in (a sample), six services with their times on paper cards, a black band reading \"Walk-ins welcome when a chair is free. Bookings come first.\", a pole-stripe rule and a black footer with example hours.",
+      ),
+      pic(
+        "garvell",
+        "desktop-services",
+        1600,
+        2296,
+        "Garvell's Services page: a black menu board hanging from a hook, listing six services with a short line and a time each, then three barber cards for Sam, Nico and Jo with initials and Book buttons. Example times.",
+      ),
+    ],
+    images: [
+      pic(
+        "garvell",
+        "logo-board",
+        1600,
+        1200,
+        "The Garvell Barbers logo board: the round badge with GARVELL on a black ring and Barbers in red script, a cream G on a red circle, the wordmark in cream on black, palette and type.",
+        "The logo, its alternates, palette and type.",
+      ),
+      pic(
+        "garvell",
+        "sign",
+        1600,
+        1200,
+        "Flat artwork for Garvell's double-sided hanging sign, the badge on one face and the wordmark on black on the other, beside a window decal in pole red with Walk-ins welcome and the opening hours.",
+        "The hanging sign and the window decal. Example hours.",
+      ),
+      pic(
+        "garvell",
+        "mockup-sign",
+        1600,
+        1200,
+        "An illustration of the Garvell shop front on a cream brick wall: a black fascia with the wordmark, the window decal, a red and cream barber pole, a door marked No. 7, and the badge sign hanging from a bracket.",
+        "The shop on the street. An illustration, drawn in code.",
+      ),
+      pic(
+        "garvell",
+        "mockup-phone",
+        1600,
+        1200,
+        "An illustration of a phone showing Garvell's Today screen on a pale counter, with scissors, a comb and a folded towel with red stripes.",
+        "The Today screen on the counter. An illustration, drawn in code.",
+      ),
+      pic(
+        "garvell",
+        "mockup-card",
+        1600,
+        1200,
+        "An illustration of a printed Garvell service list with times, the black back of an appointment card with the wordmark, and its cream front reading Your next cut with Nico, Tue 12 Jan, 13:40.",
+        "Service list and appointment card. An illustration, drawn in code. Example times.",
+      ),
+    ],
+    tools: DRAWN,
+    made: "2026-12",
+    updated: "2026-12-12",
+    ai: false,
+  },
+  // Ollibo: drawn in HTML, CSS and SVG with SIL OFL fonts (Baloo 2, Lexend); logo, shapes, notebook, worksheet, folder,
+  // session card and door sticker drawn in code. Drawn only, by choice (12 Dec 2026): no photos at all, so no children
+  // or children's hands (the brief's optional stock photos, 1288566609 included, were not used). No prices and no
+  // offers: the brief's example prices and its free first session were left out until Julius decides. No marks, scores,
+  // exams, school years or tutor qualifications. Sessions, notes, dates, the timetable and hours are labelled as examples.
+  {
+    slug: "ollibo",
+    share: "/library/ollibo/share.jpg",
+    brand: "Ollibo",
+    business: "Tutoring centre",
+    industry: "education",
+    kind: "website",
+    summary: "A website and parent screens for an after-school tutoring centre for ages 9 to 16, with its logo, a worksheet and folder, and a door sticker.",
+    choices: [
+      "White with big flat circles and rounded blocks in sunflower, ultramarine and periwinkle, calm ink type, and one small poppy dot.",
+      "The logo is ollibo in lowercase Baloo 2, starting with a sunflower circle and ending with an ultramarine one, with a poppy dot on the i.",
+      "Session notes say what was practised, what went well and what to try at home, never marks; sessions, dates and the timetable are labelled as examples, and there are no prices.",
+    ],
+    mobile: [
+      appScreen("ollibo", "week", "Ollibo's This week screen: a big sunflower circle at the top right, \"Hi, Rumi\", a chip for Leo, age 11, two session cards (Maths on Tuesday with Ada, Reading and writing on Thursday with Ben) and a periwinkle card for the homework room. Example sessions."),
+      appScreen("ollibo", "note", "Ollibo's session note, \"Maths with Ada, Tue 12 Jan\": what we practised, what went well and a ten-minute task to try at home, each with a small poppy dot, a butter card for next time and a Reply to Ada button. Example note."),
+      appScreen("ollibo", "book", "Ollibo's Meet a tutor first screen: subject chips with Maths picked, age chips with 9 to 11 picked, three example dates with Wed 20 Jan picked, and a Book Wed 20 Jan, 16:00 button in ultramarine."),
+      appScreen("ollibo", "plans", "Ollibo's Plans screen: Once a week, Twice a week and Homework room only on rounded cards with a coloured circle each, a note to ask about prices at the first session, and a drawn map tile for the centre with its hours. Example hours."),
+    ],
+    desktop: [
+      page("ollibo", 'Ollibo\'s home page: "Homework feels easier with someone beside you." in large ink Baloo 2, Book a first session and See the timetable buttons, and a sunflower circle, an ultramarine block and a periwinkle circle behind a drawn open notebook and pencil.'),
+      pic(
+        "ollibo",
+        "desktop-sections",
+        1600,
+        1911,
+        "The rest of Ollibo's home page: three subject cards with a big circle each, How it works in three numbered steps on butter, a periwinkle band reading \"Groups of up to six, so everyone gets time with the tutor.\" and an ultramarine footer with example hours.",
+      ),
+      pic(
+        "ollibo",
+        "desktop-timetable",
+        1600,
+        1228,
+        "Ollibo's Timetable page: day tabs with Tuesday picked, five sessions with a coloured circle for each subject, tutor, ages and places left, one full with a waiting list, and a sunflower card reading \"New here?\" Example timetable.",
+      ),
+    ],
+    images: [
+      pic(
+        "ollibo",
+        "logo-board",
+        1600,
+        1200,
+        "The Ollibo logo board: ollibo in ink with a sunflower first o, an ultramarine last o and a poppy dot, the same in white on ultramarine, the two overlapping circles as an icon, palette and type.",
+        "The logo, its alternates, palette and type.",
+      ),
+      pic(
+        "ollibo",
+        "mockup-devices",
+        1600,
+        1200,
+        "An illustration of a laptop showing Ollibo's Timetable page and a phone showing a session note, on a pale table with a sunflower mug.",
+        "The Timetable page and a session note. An illustration, drawn in code.",
+      ),
+      pic(
+        "ollibo",
+        "mockup-folder",
+        1600,
+        1200,
+        "An illustration of an ultramarine Ollibo folder, a Fractions practice worksheet with three sums to try at home, a pencil, and a session card reading Tue 16:00, Maths with Ada.",
+        "Worksheet, folder and session card. An illustration, drawn in code. Example session.",
+      ),
+      pic(
+        "ollibo",
+        "mockup-door",
+        1600,
+        1200,
+        "An illustration of a glass door with the Ollibo icon sticker, the wordmark and the opening hours, beside a white wall sign pointing up the stairs to the first floor.",
+        "The door sticker. An illustration, drawn in code. Example hours.",
+      ),
+    ],
+    tools: DRAWN,
+    made: "2026-12",
+    updated: "2026-12-12",
+    ai: false,
+  },
   // Brands 23 and 24 (designed 28 Nov 2026). Kept together at the top of the list, like Ivrosa and Holtrig (PR #49).
   // Kernaby Farm Supply: drawn in HTML, CSS and SVG with SIL OFL fonts (Vollkorn, Lato); logo, woodcut prints, sacks,
   // fence diagram, price board and seed bag drawn in code; free Adobe Stock photos licensed under the Standard licence
