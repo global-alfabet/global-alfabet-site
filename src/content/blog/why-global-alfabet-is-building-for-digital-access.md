@@ -3,12 +3,12 @@ title: Why Global Alfabet is building for digital access
 subtitle: A practical approach to helping more businesses take part in the digital economy.
 author: Global Alfabet Team
 date: 2026-07-23
-updated: 2026-11-03
+updated: 2026-12-12
 category: Company news
 cover: /images/digital-access.jpg
 coverAlt: A woman using a tablet, with lines of light connecting digital icons around her
 coverCredit: Adobe Stock, licensed by Julius Choga for Global Alfabet
-summary: Global Alfabet builds simple digital products, Alfa Maps, Alfa Finda and Alfa Shop, that help businesses and property developers become easier to find, trust and contact.
+summary: Global Alfabet builds simple digital products, Alfa Maps, Alfa Finda and Alfa Shop, that make businesses and property developers easier to find and trust.
 ---
 
 Around the world, many capable businesses still have limited digital visibility. Customers may know them through word of mouth, but struggle to find accurate information, products, services or contact details online. Property has a similar problem: buyers who can't visit a site find it hard to picture a plot from a layout plan.
