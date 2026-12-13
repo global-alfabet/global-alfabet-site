@@ -8,7 +8,7 @@ category: Company news
 cover: /images/digital-access.jpg
 coverAlt: A woman using a tablet, with lines of light connecting digital icons around her
 coverCredit: Adobe Stock, licensed by Julius Choga for Global Alfabet
-summary: Global Alfabet builds simple digital products, Alfa Maps, Alfa Finda and Alfa Shop, that make businesses and property developers easier to find and trust.
+summary: Global Alfabet builds simple digital products. Alfa Maps shows estates in 3D, Alfa Finda helps people find businesses, and Alfa Shop is coming soon.
 ---
 
 Around the world, many capable businesses still have limited digital visibility. Customers may know them through word of mouth, but struggle to find accurate information, products, services or contact details online. Property has a similar problem: buyers who can't visit a site find it hard to picture a plot from a layout plan.
