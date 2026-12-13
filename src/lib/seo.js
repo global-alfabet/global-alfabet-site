@@ -106,10 +106,28 @@ export const routes = [
 const LIBRARY_PATH = "/studio/library/";
 const itemTitle = (item) => `${item.brand}: ${kindById[item.kind].one} concept`;
 // The summary and the item's labels, with "By Global Alfabet Studio." when it still fits in 160 characters.
+// The labels always stay (they say the work is a concept for a fictional brand). When the summary and the labels
+// don't fit, the last things in the summary's "with ..." list are left out, so the description stays under 160
+// and search results don't cut off the labels.
+const MAX_DESCRIPTION = 159;
+function fitSummary(summary, room) {
+  const body = summary.replace(/\.$/, "");
+  const at = body.indexOf(", with ");
+  if (summary.length <= room || at < 0) return summary;
+  const head = body.slice(0, at);
+  const things = body.slice(at + ", with ".length).split(/, | and /);
+  for (let n = things.length - 1; n >= 1; n--) {
+    const list = n === 1 ? things[0] : `${things.slice(0, n - 1).join(", ")} and ${things[n - 1]}`;
+    const short = `${head}, with ${list}.`;
+    if (short.length <= room) return short;
+  }
+  return `${head}.`;
+}
 function itemDescription(item) {
   const labels = labelsOf(item).join(" ");
   const long = `${item.summary} By Global Alfabet Studio. ${labels}`;
-  return long.length < 160 ? long : `${item.summary} ${labels}`;
+  if (long.length <= MAX_DESCRIPTION) return long;
+  return `${fitSummary(item.summary, MAX_DESCRIPTION - labels.length - 1)} ${labels}`;
 }
 function creativeWork(item, url) {
   const pictures = [...item.desktop, ...item.mobile, ...item.images].map((p) => absolute(p.src));
